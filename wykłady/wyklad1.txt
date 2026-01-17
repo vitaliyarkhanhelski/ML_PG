@@ -1,0 +1,275 @@
+Mateusz Serocki
+
+
+
+Regresja
+algorytmy drzewiaste
+pipeline
+github
+
+
+Maj - zaliczenie projektowe
+
+
+
+pierwszy przedmiot - prosty, drugi trudny
+
+
+
+na zaliczenie bedzie tylko kod i materialy z zajec
+
+
+
+zgłaszać wszystkie pytania, dużo przestrzeni do zadawania pytań
+
+jak najszybciej zaczac prace nad projektem
+
+pobranie danych
+przygotowanie danych
+modelowanie danych
+
+
+Zaliczenie:
+
+konto na githubie + bedzie wspolny repositorium, beda branche, nie uruchamiamy kodu, co ten kod robi, wyjasnic
+
+
+https://www.kaggle.com/ - sa dostepne zniory danych, darmowe do pobrania
+wybrac zbior danych ktory sie podoba, sami wybrac, my definiujemy ten zbior i jego złożoność, jest dostep do kodu, do skryptów, sa prostsze projekty
+bedzie repozitorium z danymi (naukowe dane), z repozitorium zbior nie brac na zaliczenie
+maly zbior daje inne wyniki, male dane, ciezko interpretowac
+KROK 1 - POBRANIE DANYCH. Wybieramy data set, pobieramy
+KROK 2 - feature engineering, stworzyc nowe zmienne, poznamy rozne techniki, zferyfikowac dane, czy sa braki
+KROK 3 - modelowanie danych, Liniar Regression, Logistic Regression etc. (rozpiszemy jak algorytmy sie obliczaja, zeby to zrozumiec)
+KROK 4 - optymalizacja hiperparametrow - co uzywac a co nie uzywac, Optuna
+KROK 5 - wyniki, interpretacja resultatów, feature importance, shaplay, PDP etc.
+kazdy z podpunktow oceniany od 0 do 2, zeby dostac 2 punkty, zoptymalizowac cos wiecej, pobrac dane za pomoca API
+w ramach pracy bedziemy odkrywac mozliwosci
+razem mozna zyskac max 10 punktow z 5 krokow, dodatkowe punky sa dla tych co chca sie nauczyc, funkcje, dobre komentarze, 12 punktow - realna skala, minimum 6 punktow + zadbac o jakosc kodu, zapytac czy kod jest dobrze napisany, zmienne konfihuracyjne w config pliku .env
+ten projekt moze byc uzyty na obronie, bo jest kompleksowy
+nie powtarzac zbiorów, wybierac indiwidualnie, na discordzie ustawic
+
+
+Gen AI - modele generatywnem jak Chat GPT
+
+Data Science + Machine Learning Engineering
+
+RAG (Retrieval-Augmented Generation) - modele regeneratywne, framework, ktory zaklada ze wykorzystujemy modul, ale dodajemy kontekst, podpiac wewnetrzna dokumentacje, baza danych
+
+podpinamy z reguly cala baze danych, wektyruzujemy, podpinamy nowe zrodlo wiedzy
+
+
+
+Zadanie domowe - poprosic GPT o zmyslenie historii o Tomku na 2 strony i opowiedziec cos waznego o Tomku.
+
+zapisac do txt pliku - mozna zapytac na podstawie zalaczonych danych
+
++ - dodac plik (RAG)
+
+
+
+Data Science - 2010 zaczeli prace, konkuruje sie z kims kto ma 16 lat doswiadczenia
+
+lepiej uczyc sie Gen AI - tylko 3 lata roznicy i on jest bardzo dynamiczny, nie ma Gen AI bez machine learning, pojsc w kierunku Gen AI, Gen AI nie jest banka, juniorow nie potrzebuja, beda sami specjalisci, nie bedzie nowych inzynierow, nikt nie zatrudnia nowych osob, rynek dziala jak trampolina, projektow jest duzo, jest dynamika, trzeba caly czas sie rozwijac - wchodza nowe techniki
+
+MCP - uczyc sie, wszyscy o tym gadaja
+
+Dev Trends - podcast?
+
+
+
+RAG -> RAG z rankingiem
+
+
+
+AI Technical Engineer -> Gen AI, chat boty, co lacza sie do bazy danych, tworza kod, dashboardy, 
+
+Multi Agent System -  wizualizacja, zna baze danych, kolumny, wizualizuje, laczenie sie do bazy danych, SQL, napisac kod by zrobic wizualizacje
+
+
+
+Problemy w uczeniu maszynowym
+
+Python, AWS, Multi Agent Systems
+
+
+
+Supervised Learning
+
+kiedy mamy Y i chceny przewidywac w przyszlosci
+zbior X (featture) -> Y - target, co ja chce przewidziec
+
+Yh - predykacja, nasza obliczona wartosc, przewidujemy, zaprognozowac estymate, na podstawie info - co jest problemem, z czym mamy problem - co jest igrek - ile rowerow jutro wynajmą
+
+model sluzy - rozumiejac dane i odpowiedzi juz bedzie dawal nowe odpowiedzi w przyszlosci
+
+
+
+dane wejsciowe X1 - przewidujemy target Y1
+
+dane wejsciowe X2 - przewidujemy target Y2
+
+problem - czym jest Y
+
+
+https://medium.com/
+
+
+
+Bedzie prezentacja wyslana i w git
+
+
+
+Supervised Learning:
+
+Regresja -> problem jest ciągły, cos moze byc pomiedzy, zmienna ciągła - cena, sprzedaż
+
+Problem klasyfikacyjny - jedna opcja
+
+
+
+ML jest do ulatwiania zycia, nie maja pelnej kontroli
+
+
+
+Unsupervised Learning (uczenie nienadzorowane)
+
+nie ma igreków, chcemy przewidywac, nie ma targetu, n.p. nauczyc algoytm gry w szachy, wyjsc z labiryntu, daje sie punkty za wykonanie, im mniej punktow tym lepiej. W szachach jest moc ruchu, szachy sa policzalne, z algorytmem juz sie nie jest w stanie wygrac
+znalezc pewne patterny, wzorce, wprowadzamy wymiary -> z, czy mozna rozwiazac problem w wiekszych wymiarach
+zawsze dobieramy algorytm do projektu
+
+
+Reinforcement learning - pierwszy algorytm szachy
+
+Uczy się przez interakcję ze środowiskiem
+Dostaje nagrodę lub karę
+Celem jest maksymalizacja sumy nagród
+
+
+
+
+Classification (Klasyfikacja)
+
+nasza zmienna jest binomialna (ma rozne klasy wartosci), problem binaryny (0, 1) - kupil nie kupil, mezczyzna/kobieta, zerojedynkowe przyklady
+problem wieloklasowy - oceny z kolokwium 2/3/4/5/6 (prawdopodobienstwo zaistnienia jednej z kategorii) - nie ma relacji zachowanej, nie ma czesci wspolnej
+regresja da nam 2.8, co jest blizej
+nasz problem (target = Y) - zmienna celu, odpowiedz na pytanie, jesli Y = 0/1 - zerojedynkowy, Y nalezxy do rozkladu binarnego
+klasy 2/3/4/5/6 nadal klasyfikacje 0/1 - dwojka liub nie, trojka lub nie - rozklad binomialny (binarny to przypadek rozkladu binomialnego)
+
+
+Przyklad architektury dla problemu uczenia maszynowego
+
+konkretny schemat podejscia (prrof of concept - POC - potwierdzenie ze cos ma sens, udowodnienie wstepne, ze warto inwestowac, nie koniecznie calkowite rozwiazanie problemu)
+Value - projekt nie dziala (tez praca, tez warto), to nie jest porazka ze cos nie zadzailalo
+
+
+
+POC (Proof of Concept):
+
+project overview (supercised [regression or classification] /unsupervised)
+explonatory analysis - sprawdzenie danych, przygotowanie, czy sa braki, jakie cechy,
+feature selection/feature engineering - jak z tej zmiennej stworzyc liczby, czy ma value - data leakage, musimy miec historyczne dane
+data leakeage - jeszcze nie wiemy tej zmiennej
+
+In statistics and machine learning, leakage (also known as data leakage or target leakage) refers to the use of information during model training that would not be available at prediction time
+
+trzeba miec informacje, zeby zrobic predykcje
+
+TARGET - kupil/nie kupil, data leakage - godzina polaczenia, prawdopodobieństwo
+
+model training - jak zrozumielismy o co chodzi, jakie dane i jakie zmienne wziac z tych danych, wisieńka na torcie (jaki algorytm zastosowac - jest trudne, a zastosowanie - najlepsze) 5% pracy, pol dnia, reszta miesiacami, dlatego trzeba rozumiec algorytmy, prawie na wszystko jest algorytm
+model evaluation - ocena, ustawic jak ewaluowac model, najczesciej popelniany blad - zle zaprezentowanie pracy, kluczem zawsze jest porownanie do punktu zera (punkt wyjscia) - model benchmarkowy - bardzo prosty, udowodnic ze zrobilismy progres, ze mozemy mierzyc swoj progres w czasie
+results interpretation - co mialo wplyw na wynik, co ma sens w tym modelu, moze jakies zmienne byly pominiete (wprowadzaja jedynie szum, zasmiecaja model), takie zmienne wywalamy na feature selection
+does result satisfy business (jesli nie, to wracamy do explonatory analysis)
+
+
+DATA LAKE - najgorsze rozwiazanie, smietnik, nie trzeba utrzymywac danych, tabel
+
+
+
+when POC finished, robimy MVP - Minimum Valiable Product
+
+____________________________
+
+Pobranie danych - rozne zrodla danych(postgress, mongodb), chmury(AWS/Azure), bazy danych, z internetu(web scrapping), z pliku
+
+Azure jest prostszy
+
+
+
+Przygotowanie
+
+czyszczenie - czy dane nie zawieraja bledy, czy jest ten sam typ, czy sa braki danych. Data Ingineer - rozumie dane, umie interpretowac. Prawdopodobieństwo jest od 0 do 100% (pandas profiling - paczka, buduje szybki raport csv, korelakcji, braki danych - najlepiej na mniejszym zbiorze danych, mozna wziac mala reprezentatywna probke, okiem nie jestesmy w stanie pojac)
+tworzenie nowych zmiennych - zsumowanie kilku cech, zastapienie kilku cech jedna cecha, dodanie flagi do poszczególnych obserwacji
+ML - rozwiazac Y(przewidziec target) przez X-y
+
+Linear Regression - dopasowanie prostej, kwadrat odleglosci, mierzymy dalekosc do prostej, szukamy gdzie suma pol jest najmniejsza - najmniejsza suma kwadratow
+
+parameter modelu - wspolczynnik nachylenia
+
+znalezc najlepsza prosta ktora zminimalizuje blad sumy kwadratow (zminimalizuje kwadraciki)
+
+zadanie modelowanie - znalezc a i b
+
+y = ax + b
+
+logarytm, eksopenta - zrozumiec jaki rozklad
+
+
+
+regresja liniowa - rozklad normalny
+
+regresja liniowa nie rozwiazemy problemu zawsze
+
+rozkład(mowimy o Y-grekach!!!) - statystyczny rozkład danych, czyli sposób, w jaki wartości zmiennej występują w zbiorze danych. Ile wartosci unikatowych wystepuje, budujemy histogram, jak często pojawiają się konkretne wartości w danych, rozklad cechy, definiuje
+
+jeden algorytm rozwiazuje rozklad!!!
+
+
+
+tworzenie nowych zmiennych - mozna dodac flagi - zwrocic uwage na te miejsce
+
+szeregi czasowe
+
+linia nie zawsze rozwiaze problem
+
+linia - parabloa y = ax2 + bx + c
+
+
+
+wizualizacja danych by zobaczyc zaleznosci, do kwadratu lub wielowymiarowe, dodawac nowe zmienne, wymiary, dostrajac, nawet 1% - mozna zarobic
+
+
+
+PaGDA https://www.meetup.com/pl-pl/pygda-pl/
+
+
+
+_____________
+
+PCA - Principal Component Analysis
+
+jak z kilku zmiennych stworzyc jedna zmienna, jesli mamy skorelowane zmienne (maja zaleznosci, np. obie rosna lub ujemny przyrost, jest relacja, moze byc jednostajna)
+jesli zmienne sa skorelowane, niosa te sama informacje, nie ma sensu trzymac te 2 zmienne, informacja jest ta sama
+wyciagamy wszystkie informacje ze zmiennych i wkladamy w nowa zmienna
+
+
+nie ma igreka, tylko X-y
+
+1) srednia
+
+zyskalismy zmiejszenie wymiarowosci, ale stracilismy interpretacje(informatywnosc)\
+
+redukcja wymiarowosci - zwiekszenie skutecznosci modelu
+
+jesli chcemy interpretowalnosc - nie stosujemy PCA
+
+
+
+
+
+czasem ML algorytmy mozemy rozpisac na kartce
+
+
+
+sieci neuronowe dzialaja na pochodnych lancuchowych
